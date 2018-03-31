@@ -1,4 +1,3 @@
-# Release 1: Pseudo Code + Structure
 ## April 2, 2018
 ## Targets
 1. Agree on message format between all systems (QGC, Drone, Data Station)
