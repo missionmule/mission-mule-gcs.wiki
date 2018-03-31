@@ -1,0 +1,26 @@
+# Release 1: Pseudo Code + Structure
+## Targets
+1. Agree on message format between all systems (QGC, Drone, Data Station)
+2. Write in all anticipated functions, specifying their inputs and outputs
+
+## Responsibilities - Sunday
+### Dani:
+* Set up hardware to begin testing (Pixhawk, Raspberry Pi, peripherals)
+* Give Mounir and Kris access to Drone and Data Station repos
+
+### Mounir and Kris:
+* Set up QT and successfully build QGroundControl
+
+## Responsibilities - Monday
+### Dani:
+* Write in required functions with pseudo code on Drone Companion Computer and Data Station
+
+### Mounir:
+* To be decided
+
+### Kris:
+* To be decided
+
+
+ 
+
