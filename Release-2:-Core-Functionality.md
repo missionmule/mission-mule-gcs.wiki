@@ -1,4 +1,3 @@
-# Release 2: Core Functionality
 ## April 9, 2018
 ## Targets
 1. Full core functionality should be present
