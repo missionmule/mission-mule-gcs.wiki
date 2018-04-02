@@ -16,7 +16,7 @@
 * Write in required functions with pseudo code on Drone Companion Computer and Data Station
 
 ### Mounir:
-* To be decided
+* Identify where the code base needs to be changed to allow for setting of parameter 1 in MAVLink commands
 
 ### Kris:
 * Set up skeleton structure for Xbee communication between QGC and camera-traps on QGC side
