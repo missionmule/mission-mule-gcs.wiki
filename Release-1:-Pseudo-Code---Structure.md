@@ -19,7 +19,7 @@
 * To be decided
 
 ### Kris:
-* Set up skeleton structure for Xbee communication between QGC and camera-traps
+* Set up skeleton structure for Xbee communication between QGC and camera-traps on QGC side
 
 
  
