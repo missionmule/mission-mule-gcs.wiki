@@ -19,7 +19,7 @@
 * To be decided
 
 ### Kris:
-* To be decided
+* Set up skeleton structure for Xbee communication between QGC and camera-traps
 
 
  
