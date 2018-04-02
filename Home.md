@@ -6,8 +6,8 @@
 
 In addition to the main modifications made in QGroundControl, there will be changes made in Drone Companion Computer code base as well as the Data Station code base. The repositories for both of these can be found in the following links:
 
-Data Station Code Base: https://github.com/mslos/Camera-trap-Wadi
-Drone Companion Computer Code Base: https://github.com/mslos/Drone-Wadi
+* Data Station Code Base: https://github.com/mslos/Camera-trap-Wadi
+* Drone Companion Computer Code Base: https://github.com/mslos/Drone-Wadi
 
 ## Functionality to be Added
 ### Configure Brand new Data Stations
