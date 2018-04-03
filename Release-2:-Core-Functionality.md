@@ -5,7 +5,9 @@
 
 ## Responsibilities
 ### Dani:
-* To be determined
+* Re-factor Data Station code so that it is not one Arduino 'sketch' ([issue](https://github.com/mslos/Camera-trap-Wadi/issues/5))
+* Add support in Data Station for new QGroundControl requests over XBee ([issue](https://github.com/mslos/Camera-trap-Wadi/issues/6))
+* Add code to read in drone companion computer to read MAVlink commands to build a full mission ([issue](https://github.com/mslos/Drone-Wadi/issues/5))
 ### Mounir:
 * To be determined
 
