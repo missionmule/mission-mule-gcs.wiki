@@ -12,5 +12,8 @@
 * To be determined
 
 ### Kris:
-* To be determined
+* Implement basic communication between QGroundControl and Data Station from QGroundControl side.
+* Set up framework for passing data to a data station from QGroundControl side.
+* Create Query function.
+* Pass query results to spreadsheet.
 
