@@ -9,7 +9,7 @@
 * Add support in Data Station for new QGroundControl requests over XBee ([issue](https://github.com/mslos/Camera-trap-Wadi/issues/6))
 * Add code to read in drone companion computer to read MAVlink commands to build a full mission ([issue](https://github.com/mslos/Drone-Wadi/issues/5))
 ### Mounir:
-* To be determined
+* Modify QGroundControl to allow for passing parameter #1 in a MAVLink command.
 
 ### Kris:
 * Implement basic communication between QGroundControl and Data Station from QGroundControl side ([issue](https://github.com/dbcarelli/qgroundcontrol-mission-mule/issues/2)).
