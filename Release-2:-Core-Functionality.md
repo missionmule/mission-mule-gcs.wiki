@@ -12,7 +12,7 @@
 * To be determined
 
 ### Kris:
-* Implement basic communication between QGroundControl and Data Station from QGroundControl side.
+* Implement basic communication between QGroundControl and Data Station from QGroundControl side ([issue](https://github.com/dbcarelli/qgroundcontrol-mission-mule/issues/2)).
 * Set up framework for passing data to a data station from QGroundControl side.
 * Create Query function.
 * Pass query results to spreadsheet.
