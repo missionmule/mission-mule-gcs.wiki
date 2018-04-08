@@ -1,4 +1,4 @@
-## April 9, 2018
+## April 11, 2018
 ## Targets
 1. Full core functionality should be present
 2. All user stories should be accomplish-able (no GUI necessary, ssh-ing permitted)
