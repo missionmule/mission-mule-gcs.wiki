@@ -7,6 +7,7 @@
 ## Responsibilities
 ### Dani:
 * Work with Mounir to enable serial communication using XBee from QGC to data stations.
+* Test full functionality of data station response to new commands from QGC. 
 
 ### Mounir:
 * Work with Dani to enable serial communication using XBee from QGC to data stations.
