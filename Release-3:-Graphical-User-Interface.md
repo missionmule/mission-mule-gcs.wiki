@@ -2,12 +2,16 @@
 ## Targets
 1. All user stories should be accomplish-able through GUI, no ssh-ing allowed
 
+*After last week, we are slightly behind schedule, so some tasks are being carried over here.
+
 ## Responsibilities
 ### Dani:
-* To be determined
+* Work with Mounir to enable serial communication using XBee from QGC to data stations.
 
 ### Mounir:
-* To be determined
+* Work with Dani to enable serial communication using XBee from QGC to data stations.
 
 ### Kris:
-* To be determined
+* Add spreadsheet view.
+* Make spreadsheet view and map view update according to changes made in either one.
+* Create a ComplexMissionItem to represent a data station composed of a 31010 CMD and a 16 CMD. 
