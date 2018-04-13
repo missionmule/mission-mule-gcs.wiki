@@ -14,5 +14,5 @@
 
 ### Kris:
 * Add spreadsheet view.
-* Make spreadsheet view and map view update according to changes made in either one.
-* Create a ComplexMissionItem to represent a data station composed of a 31010 CMD and a 16 CMD. 
+* Make spreadsheet view and map view update according to changes made in either one. [link](https://github.com/dbcarelli/qgroundcontrol-mission-mule/issues/5)
+* Create a ComplexMissionItem to represent a data station composed of a 31010 CMD and a 16 CMD. [link](https://github.com/dbcarelli/qgroundcontrol-mission-mule/issues/6)
