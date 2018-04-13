@@ -6,11 +6,11 @@
 
 ## Responsibilities
 ### Dani:
-* Work with Mounir to enable serial communication using XBee from QGC to data stations.
+* Work with Mounir to enable serial communication using XBee from QGC to data stations. ([Issue](https://github.com/dbcarelli/qgroundcontrol-mission-mule/issues/7))
 * Test full functionality of data station response to new commands from QGC. 
 
 ### Mounir:
-* Work with Dani to enable serial communication using XBee from QGC to data stations.
+* Work in the DataStationLink class into the overall QGC application ([Issue](https://github.com/dbcarelli/qgroundcontrol-mission-mule/issues/4))
 
 ### Kris:
 * Add spreadsheet view.
