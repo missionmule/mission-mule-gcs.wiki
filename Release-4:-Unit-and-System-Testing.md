@@ -3,12 +3,21 @@
 1. Determine all edge cases
 2. Build test suite
 
+*Targets carried over
+1. Finish GUI interaction in uploading a mission and deploying a data station 
+
 ## Responsibilities
 ### Dani:
-* To be determined
+* Create functionality to allow user to populate Plan View automatically based on Data Station selected in Spreadsheet View
+* Add code to Data Station to collect GPS data and return it on request
+* Write system test based on pre-agreed set of data stations to be received from QGC.
+* Write code to return a pre-agreed set of information to system test data station deployment. "Assert-True's" will happen at QGC.
 
 ### Mounir:
-* To be determined
+* Create functionality to store data station information to long term memory and, by extension, to read that information as well. 
+* Coordinate with Kris and Dani for a system test that loads a pre-agreed list of data stations to be uploaded to the drone. "Assert-True's" will be done at the Drone. 
+* Coordinate with Dani to write system test for data station deployment based on pre-agreed information. 
 
 ### Kris:
-* To be determined
+* Allow user to modify the planned mission from the spreadsheet view.
+* Coordinate with Mounir and Dani for a system test that loads a pre-agreed list of data stations to be uploaded to the drone. "Assert-True's" will be done at the Drone.
