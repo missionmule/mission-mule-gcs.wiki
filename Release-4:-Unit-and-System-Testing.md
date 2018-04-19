@@ -10,7 +10,7 @@
 ### Dani:
 * Create functionality to allow user to populate Plan View automatically based on Data Station selected in Spreadsheet View ([Issue](https://github.com/dbcarelli/qgroundcontrol-mission-mule/issues/12))
 * Add code to Data Station to collect GPS data and return it on request ([Issue](https://github.com/dbcarelli/qgroundcontrol-mission-mule/issues/13))
-* Write system test on Drone Companion Computer based on pre-agreed set of data stations to be received from QGC.
+* Write system test on Drone Companion Computer based on pre-agreed set of data stations to be received from QGC ([Issue](https://github.com/mslos/Drone-Wadi/issues/7))
 * Write code to return a pre-agreed set of information to system test data station deployment. "Assert-True's" will happen at QGC.
 
 ### Mounir:
