@@ -11,8 +11,8 @@ The LandingSequenceManger is necessary for Kris and Dani to finish off their par
 ## Responsibilities
 ### Dani:
 * Write system test on Drone Companion Computer based on pre-agreed set of data stations to be received from QGC ([Issue](https://github.com/mslos/Drone-Wadi/issues/7))
-* Write code to return a pre-agreed set of information to system-test data station deployment. "Assert-True's" will happen at QGC ([Issue](https://github.com/mslos/Drone-Wadi/issues/8))
-* Modify Auto-Gen Mission to include the landing sequence and takeoff
+* Write code to return a pre-agreed set of information to system-test data station deployment. "Assert-True's" will happen at QGC ([Issue](https://github.com/dbcarelli/qgroundcontrol-mission-mule/issues/22))
+* Modify Auto-Gen Mission to include the landing sequence and takeoff ([Issue](https://github.com/dbcarelli/qgroundcontrol-mission-mule/issues/21))
 
 ### Mounir:
 * Create LandingSequenceManager (this is a blocking element)
