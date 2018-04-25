@@ -11,15 +11,16 @@ The LandingSequenceManger is necessary for Kris and Dani to finish off their par
 ## Responsibilities
 ### Dani:
 * Write system test on Drone Companion Computer based on pre-agreed set of data stations to be received from QGC ([Issue](https://github.com/mslos/Drone-Wadi/issues/7))
-* Write code to return a pre-agreed set of information to system-test data station deployment. "Assert-True's" will happen at QGC.
+* Write code to return a pre-agreed set of information to system-test data station deployment. "Assert-True's" will happen at QGC ([Issue](https://github.com/mslos/Drone-Wadi/issues/8))
 * Modify Auto-Gen Mission to include the landing sequence and takeoff
 
 ### Mounir:
 * Create LandingSequenceManager (this is a blocking element)
 * Sort out the DataStationLink auto-disconnect thing
-* Coordinate with Kris and Dani for a system test that loads a pre-agreed list of data stations to be uploaded to the drone. "Assert-True's" will be done at the Drone.
-* Coordinate with Dani to write system test for data station deployment based on pre-agreed information.
+* Coordinate with Kris and Dani for a system test that loads a pre-agreed list of data stations to be uploaded to the drone. "Assert-True's" will be done at the Drone ([Issue](https://github.com/mslos/Drone-Wadi/issues/7))
+* Coordinate with Dani to write system test for data station deployment based on pre-agreed information ([Issue](https://github.com/mslos/Drone-Wadi/issues/8))
 
 ### Kris:
-* Coordinate with Mounir and Dani for a system-test that loads a pre-agreed list of data stations to be uploaded to the drone. "Assert-True's" will be done at the Drone.
+* Coordinate with Mounir and Dani for a system-test that loads a pre-agreed list of data stations to be uploaded to the drone. "Assert-True's" will be done at the Drone ([Issue](https://github.com/mslos/Drone-Wadi/issues/7))
 * Create functionality to select pre-designed landing sequences
+* Coordinate with Dani to write system test for data station deployment based on pre-agreed information ([Issue](https://github.com/mslos/Drone-Wadi/issues/8))
