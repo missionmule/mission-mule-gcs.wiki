@@ -18,9 +18,9 @@ The LandingSequenceManger is necessary for Kris and Dani to finish off their par
 * Create LandingSequenceManager (this is a blocking element)
 * Sort out the DataStationLink auto-disconnect thing
 * Coordinate with Kris and Dani for a system test that loads a pre-agreed list of data stations to be uploaded to the drone. "Assert-True's" will be done at the Drone ([Issue](https://github.com/mslos/Drone-Wadi/issues/7))
-* Coordinate with Dani to write system test for data station deployment based on pre-agreed information ([Issue](https://github.com/mslos/Drone-Wadi/issues/8))
+* Coordinate with Dani to write system test for data station deployment based on pre-agreed information ([Issue](https://github.com/dbcarelli/qgroundcontrol-mission-mule/issues/22))
 
 ### Kris:
 * Coordinate with Mounir and Dani for a system-test that loads a pre-agreed list of data stations to be uploaded to the drone. "Assert-True's" will be done at the Drone ([Issue](https://github.com/mslos/Drone-Wadi/issues/7))
 * Create functionality to select pre-designed landing sequences
-* Coordinate with Dani to write system test for data station deployment based on pre-agreed information ([Issue](https://github.com/mslos/Drone-Wadi/issues/8))
+* Coordinate with Dani to write system test for data station deployment based on pre-agreed information ([Issue](https://github.com/dbcarelli/qgroundcontrol-mission-mule/issues/22))
